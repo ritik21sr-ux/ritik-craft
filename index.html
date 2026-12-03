@@ -466,6 +466,7 @@ footer a:hover{color:var(--cream)}
 
 /* Floating chat */
 @media (max-width:640px){#packs table,#packs tbody,#packs tr,#packs td{display:block;width:100%}#packs thead{display:none}#packs tr{padding:14px 18px;border-top:1px solid var(--line)}#packs td{padding:3px 0;border:0;white-space:normal}}
+#packs table{table-layout:auto;width:100%}#packs td,#packs th{white-space:normal;vertical-align:top}#packs td:nth-child(3){white-space:nowrap}
 .wa-float{position:fixed;text-decoration:none;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:90}
 .chat{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:90;display:grid;justify-items:end;gap:10px}
 .chat-btn{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#05230f;border:0;border-radius:999px;padding:12px 18px;font:800 .92rem var(--body);cursor:pointer;box-shadow:0 14px 30px rgba(0,0,0,.45)}
@@ -530,7 +531,7 @@ body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opa
   <div class="wrap">
     <a class="brand" href="#home" aria-label="Ritik Craft home"><svg aria-hidden="true"><use href="#mark"/></svg><span>RITIK <b>CRAFT</b></span></a>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="#work">Films</a><a href="#music">Music</a><a href="#websites">Websites</a><a href="#posters">Posters</a><a href="#studios">Studios</a><a href="#rates">Rates</a><a href="#contact">Contact</a>
+      <a href="#work">Films</a><a href="#music">Music</a><a href="#websites">Websites</a><a href="#posters">Posters</a><a href="#studios">Studios</a><a href="#rates">Prices</a><a href="#contact">Contact</a>
     </nav>
     <div style="display:flex;gap:8px;align-items:center">
       <a class="btn sm gold cta" href="https://wa.me/919073062830?text=Hi%20Ritik%2C%20I%20saw%20your%20website%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp me</a>
@@ -637,7 +638,7 @@ body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opa
   <section id="music">
     <div class="wrap">
       <div class="sec-head music-head">
-        <div style="display:grid;gap:16px"><p class="label">Blackframe Music by Ritik</p><h2>Original songs &amp; <em>cinematic sound.</em></h2></div>
+        <div style="display:grid;gap:16px"><p class="label">Music by Ritik Craft</p><h2>Original songs &amp; <em>cinematic sound.</em></h2></div>
         <p class="lede">Original Hindi songs, character themes and custom music for your film or campaign. Pick a track and drop the needle.</p>
       </div>
 
@@ -661,7 +662,7 @@ body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opa
             <form class="jump" id="jump"><label for="jump-in">Jump to</label><input id="jump-in" placeholder="m:ss" autocomplete="off" maxlength="8"><button class="btn sm" type="submit">Set time</button></form>
           </div>
           <p class="status" id="deck-status" aria-live="polite"></p>
-          <div><a class="link" href="#contact" id="song-like">Request a song like this →</a></div>
+          <div><a class="link" href="#contact" id="song-like">WhatsApp me for a song like this →</a></div>
         </div>
       </div>
 
@@ -705,7 +706,7 @@ body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opa
     <div class="wrap">
       <div class="sec-head">
         <div style="display:grid;gap:16px"><p class="eyebrow">For OTT &amp; micro-drama apps</p><h2>Your series, <em>scored and promoted.</em></h2></div>
-        <p class="lede">Vertical drama apps release dozens of series a month. I make the parts every series needs: a title song people hum, background score packs your editors can drop in, promos for Reels and ads, and key art. Delivered in days, with full commercial rights.</p>
+        <p class="lede">Vertical drama apps need new series often. I make the parts every series needs: a title song people hum, background score packs your editors can drop in, promos for Reels and ads, and key art. Delivered in days, with full commercial rights.</p>
       </div>
       <div class="studio-grid">
         <article class="sc"><b>01</b><h3>Series title song</h3><p>60–90 second original Hindi song from your synopsis, plus short 15 and 30 second versions for promos.</p></article>
@@ -723,7 +724,7 @@ body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opa
       </div>
       <div class="bundle" style="margin-top:28px">
         <div><p class="eyebrow">For content and music heads</p><h3 style="margin-top:10px">Get a free 30-second title-hook sample</h3><p>Send one synopsis. If you like the sample, the full title song is ₹14,999 with full commercial rights. Studio prices are under Prices → Studios.</p></div>
-        <div style="display:grid;gap:12px;justify-items:start"><a class="btn gold" href="#contact" data-service="OTT / micro-drama music (custom)">Get a free sample on WhatsApp</a><a class="btn" href="#rates" data-tab="studio">See studio prices</a></div>
+        <div style="display:grid;gap:12px;justify-items:start"><a class="btn gold" href="#contact" data-service="OTT / micro-drama music (custom)">Free sample on WhatsApp</a><a class="btn" href="#rates" data-tab="studio">See studio prices</a></div>
       </div>
     </div>
   </section>
@@ -749,7 +750,7 @@ body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opa
   <section id="rates" class="band">
     <div class="wrap">
       <div class="sec-head">
-        <div style="display:grid;gap:16px"><p class="eyebrow">Rate card · INR</p><h2>Rates &amp; <em>delivery.</em></h2></div>
+        <div style="display:grid;gap:16px"><p class="eyebrow">Price list · INR</p><h2>Prices &amp; <em>delivery.</em></h2></div>
         <p class="lede">Clear starting prices for video, music and websites. Tap “WhatsApp me” on any item and I will confirm the final price and time before we start. 50% advance to begin.</p>
       </div>
       <div id="packs" class="tbl-box" style="margin-bottom:34px"><h3>Prices at a glance</h3><div class="tbl-scroll"><table>
@@ -922,7 +923,7 @@ const RAW = [
  ["Black & Gold Beverage Concept","Food & Beverage","black-and-gold-drink",20.04,1.778,"Beverage advertising","A black-and-gold can reveal built around lighting, texture and a clean product silhouette."],
  ["ARES-7","Cinematic AI Films","ares-seven",158.21,2.353,"Narrative short film","A space mission and a long wait on Earth, told through an astronaut and his family."],
  ["Coffee Ritual","Food & Beverage","coffee",15.06,0.5625,"Vertical Reel","Concept work for a neighbourhood café. A vertical coffee Reel."],
- ["Makeup Product Demo","UGC & Social Media","makeup-demo",24.01,1.341,"Vertical Reel","A vertical makeup product demo that looks like a real customer video."],
+ ["Makeup Product Demo","Social Media Videos","makeup-demo",24.01,1.341,"Vertical Reel","A vertical makeup product demo that looks like a real customer video."],
  ["Derma Skincare","Beauty & Skincare","skincare",15.09,0.5625,"Vertical Reel","Concept work for a local beauty retailer. A vertical skincare product ad."],
  ["Gold Jewellery","Luxury & Jewellery","jewellery",15.09,0.5625,"","Close-ups and controlled lighting put jewellery detail at the centre of this 15-second product film."],
  ["Night Bike Race","Automotive","bike-race",23.3,1.778],
@@ -932,12 +933,12 @@ const RAW = [
  ["Monster Fight","Cinematic AI Films","monster-fight",15.06,1.778],
  ["Nivea Underarm Concept","Perfume & Fragrance","deodorant",15.09,0.5625],
  ["Tir Tir Beauty Concept","Beauty & Skincare","tir-tir",15.09,0.5625],
- ["Pooch & Furr Pet Film","UGC & Social Media","pooch-and-furr",15.09,1.778],
+ ["Pooch & Furr Pet Film","Social Media Videos","pooch-and-furr",15.09,1.778],
  ["Butter Heist","Character Storytelling","butter-heist",15.06,1.778],
  ["Ramen Close-Up","Food & Beverage","ramen",15.09,0.5625],
  ["Mythological Film","Cinematic AI Films","mythological",15.07,1.778],
  ["Juicer Product Film","Product Advertisements","juicer",15.09,0.5625],
- ["Azuna Product Demo","UGC & Social Media","azuna",15.06,0.5625],
+ ["Azuna Product Demo","Social Media Videos","azuna",15.06,0.5625],
  ["Ice Dance","Cinematic AI Films","ice-dance",15.06,1.778],
  ["Schezwan Chutney Concept","Food & Beverage","schezwan",10.01,1.778],
  ["Banana Chips","Food & Beverage","banana-chips",15.09,1.778],
@@ -1055,7 +1056,7 @@ selected.forEach(f => {
 });
 function serviceFor(f) {
   if (/Cinematic|Narrative|Character/.test(f.category + f.format)) return 'Cinematic AI films';
-  if (/Vertical|UGC/.test(f.format + f.category)) return 'Reels, Shorts and ads that look like real customer videos';
+  if (/Vertical|Social/.test(f.format + f.category)) return 'Reels, Shorts and ads that look like real customer videos';
   if (/Food|Beverage/.test(f.category)) return 'AI commercials and brand campaigns';
   return 'Product films';
 }
@@ -2375,7 +2376,7 @@ function siteCard(s, i) {
   card.dataset.style = s.style;
   const bg = c.img ? `background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.55)),url(${c.img}) center/cover;color:#fff` : `background:${c.bg};color:${c.fg}`;
   card.innerHTML = `<span class="glare"></span><button class="shot" type="button"><span class="live"></span><div class="mock" style="${bg}"><div class="chrome"><i></i><i></i><i></i><span></span></div><div class="inner"><small></small><strong></strong><u style="background:${c.ac};color:${c.bg === '#ffffff' || c.bg === '#1e4fd8' ? '#0f1b3d' : c.bg}">Book now</u></div><span class="orb" style="background:radial-gradient(circle at 35% 30%,#fff8,${c.ac} 45%,transparent 72%)"></span></div></button>
-  <div class="body"><span class="kind"></span><h3></h3><p></p><div class="tags"></div><div class="acts"><button class="btn sm gold" type="button">Open live demo</button><a class="link" href="#contact">I want a site like this</a></div></div>`;
+  <div class="body"><span class="kind"></span><h3></h3><p></p><div class="tags"></div><div class="acts"><button class="btn sm gold" type="button">Open live demo</button><a class="link" href="#contact">WhatsApp me for this site</a></div></div>`;
   $('.live', card).textContent = s.style.toUpperCase() + ' · LIVE DEMO';
   $('.chrome span', card).textContent = s.url; $('.inner small', card).textContent = s.kind; $('.inner small', card).style.color = c.img ? '#fff' : c.ac;
   const st = $('.inner strong', card); st.textContent = s.name; st.style.fontFamily = c.font;
@@ -2391,7 +2392,7 @@ function siteCard(s, i) {
 (function () {
   const own = el('article', 'site tilt'); own.dataset.style = 'own';
   own.innerHTML = `<span class="glare"></span><button class="shot" type="button" aria-label="Go to the top of this website"><span class="live">LIVE · YOU’RE ON IT</span><div class="mock" style="background:radial-gradient(120% 90% at 80% 40%,#3a2515,#110c09 60%);color:#f7dbc1"><div class="chrome"><i></i><i></i><i></i><span>ritik-craft</span></div><div class="inner"><small style="color:#e3b27c">AI films · songs · websites</small><strong style="font-family:var(--display)">Cinematic ads<br><i style="color:#e3b27c">made with AI.</i></strong><u style="background:#e3b27c;color:#1a110b">Watch showreel</u></div><span class="orb" style="background:conic-gradient(from 40deg,#e3b27c,#5a3b25,#e3b27c);opacity:.6"></span></div></button>
-  <div class="body"><span class="kind">Portfolio · built by me</span><h3>Ritik Craft</h3><p>This website: a 3D film carousel, a playable music deck, animated posters, a tabbed rate card and an inquiry desk that drafts WhatsApp and Gmail messages.</p><div class="tags"><span>Three.js</span><span>Video library</span><span>Music player</span><span>Lead form</span></div></div>`;
+  <div class="body"><span class="kind">Portfolio · built by me</span><h3>Ritik Craft</h3><p>This website: a 3D film carousel, a playable music deck, animated posters, a tabbed rate card and an contact form that opens WhatsApp with your message ready.</p><div class="tags"><span>Three.js</span><span>Video library</span><span>Music player</span><span>Lead form</span></div></div>`;
   own.querySelector('.shot').onclick = () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
   sitesEl.append(own); tilt(own, 4);
   SITES.forEach((s, i) => sitesEl.append(siteCard(s, i)));
@@ -2464,7 +2465,7 @@ const POSTERS = [
 const postersEl = $('#poster-grid'), live = new Set();
 POSTERS.forEach(p => {
   const f = el('figure', 'poster ' + p.cls);
-  f.innerHTML = `<div class="pv tilt" style="aspect-ratio:${p.ratio}"><video muted loop playsinline preload="none" poster="posters/${p.id}.jpg" aria-hidden="true"></video><canvas class="fx" aria-hidden="true"></canvas><div class="ov">${p.html}</div><span class="pb">${p.brand}</span><span class="sweep"></span></div><figcaption><b></b><span></span><a class="link" href="#contact" data-service="Animated poster">Order posters like this</a></figcaption>`;
+  f.innerHTML = `<div class="pv tilt" style="aspect-ratio:${p.ratio}"><video muted loop playsinline preload="none" poster="posters/${p.id}.jpg" aria-hidden="true"></video><canvas class="fx" aria-hidden="true"></canvas><div class="ov">${p.html}</div><span class="pb">${p.brand}</span><span class="sweep"></span></div><figcaption><b></b><span></span><a class="link" href="#contact" data-service="Animated poster">WhatsApp me for this</a></figcaption>`;
   $('figcaption b', f).textContent = 'Sample · ' + p.brand; $('figcaption span', f).textContent = 'Animated poster · ' + p.kind;
   $('.ov', f).setAttribute('role', 'img'); $('.ov', f).setAttribute('aria-label', 'Sample poster for ' + p.brand);
   f._p = p; f._v = $('video', f); f._c = $('canvas', f); f._parts = [];
@@ -2484,7 +2485,7 @@ const SERIES = [
 const seriesEl = $('#series-grid');
 if (seriesEl) SERIES.forEach(p => {
   const f = el('figure', 'poster ' + p.cls);
-  f.innerHTML = `<div class="pv tilt" style="aspect-ratio:${p.ratio}"><video muted loop playsinline preload="none" poster="posters/${p.id}.jpg" aria-hidden="true"></video><canvas class="fx" aria-hidden="true"></canvas><div class="ov">${p.html}</div><span class="pb">${p.brand}</span><span class="sweep"></span></div><figcaption><b></b><span></span><a class="link" href="#contact" data-service="OTT key art set">Order key art like this</a></figcaption>`;
+  f.innerHTML = `<div class="pv tilt" style="aspect-ratio:${p.ratio}"><video muted loop playsinline preload="none" poster="posters/${p.id}.jpg" aria-hidden="true"></video><canvas class="fx" aria-hidden="true"></canvas><div class="ov">${p.html}</div><span class="pb">${p.brand}</span><span class="sweep"></span></div><figcaption><b></b><span></span><a class="link" href="#contact" data-service="OTT key art set">WhatsApp me for this</a></figcaption>`;
   $('figcaption b', f).textContent = 'Sample · ' + p.html.match(/<h3>(.*?)<\/h3>/)[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); $('figcaption span', f).textContent = p.kind + ' · ' + p.brand;
   $('.ov', f).setAttribute('role', 'img'); $('.ov', f).setAttribute('aria-label', 'Sample series poster');
   f._p = p; f._v = $('video', f); f._c = $('canvas', f); f._parts = [];
