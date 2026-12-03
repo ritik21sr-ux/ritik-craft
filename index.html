@@ -467,6 +467,13 @@ footer a:hover{color:var(--cream)}
 /* Floating chat */
 @media (max-width:640px){#packs table,#packs tbody,#packs tr,#packs td{display:block;width:100%}#packs thead{display:none}#packs tr{padding:14px 18px;border-top:1px solid var(--line)}#packs td{padding:3px 0;border:0;white-space:normal}}
 #packs table{table-layout:auto;width:100%}#packs td,#packs th{white-space:normal;vertical-align:top}#packs td:nth-child(3){white-space:nowrap}
+.trust{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 4px;padding:0;color:var(--muted);font-size:.9rem}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust b{width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--on-gold);display:grid;place-items:center;font-size:.75rem}
+.site-grid.collapsed .site:nth-child(n+5){display:none}
+.sites-more{display:flex;justify-content:center;margin-top:28px}
+.wa-float{transition:opacity .25s,transform .25s}
+.wa-float.off{opacity:0;pointer-events:none;transform:translateY(12px)}
 .wa-float{position:fixed;text-decoration:none;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:90}
 .chat{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:90;display:grid;justify-items:end;gap:10px}
 .chat-btn{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#05230f;border:0;border-radius:999px;padding:12px 18px;font:800 .92rem var(--body);cursor:pointer;box-shadow:0 14px 30px rgba(0,0,0,.45)}
@@ -554,6 +561,7 @@ body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opa
           <button class="btn" id="reel-btn">See work</button>
           <a class="btn gold" href="https://wa.me/919073062830?text=Hi%20Ritik%2C%20I%20saw%20your%20website%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp me</a>
         </div>
+        <ul class="trust"><li><b>1</b> Message me on WhatsApp</li><li><b>2</b> Pay in full, I start</li><li><b>3</b> Files in 7 days</li></ul>
         <p class="hint"><i></i>Drag the reel. Click any frame to play it.</p>
       </div>
     </div>
@@ -685,7 +693,8 @@ body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opa
         <p class="lede">Some are 3D, some run live animations, some are calm and classic. Open any demo and use it: the booking forms, calculators, menus and trackers all work. Switch to phone view to see the mobile version.</p>
       </div>
       <div class="cats" id="site-filter" role="group" aria-label="Filter demos by style" style="margin-bottom:22px"></div>
-      <div class="site-grid" id="sites"></div>
+      <div class="site-grid collapsed" id="sites"></div>
+      <div class="sites-more"><button class="btn" id="sites-more">Show all 14 demos</button></div>
     </div>
   </section>
 
@@ -2370,6 +2379,8 @@ SITES.push({ id: 'jewel', name: 'Aurum Jewels', kind: 'Jewellery store', url: 'a
 
 /* ---------- demo cards + filters ---------- */
 const sitesEl = $('#sites'), siteFilter = $('#site-filter');
+$('#sites-more').onclick = e => { sitesEl.classList.remove('collapsed'); e.currentTarget.hidden = true; };
+{ const wf = $('#wa-float'), upd = () => wf.classList.toggle('off', scrollY < 500); addEventListener('scroll', upd, { passive: true }); upd(); }
 const hex = c => parseInt(c.slice(1), 16);
 function siteCard(s, i) {
   const c = s.card, card = el('article', 'site tilt');
@@ -2400,7 +2411,7 @@ function siteCard(s, i) {
   styles.forEach(st => {
     const n = st === 'All' ? SITES.length : SITES.filter(s => s.style === st).length;
     const b = el('button', 'cat', st + ' (' + n + ')'); b.type = 'button'; b.setAttribute('aria-pressed', String(st === 'All'));
-    b.onclick = () => { $$('.cat', siteFilter).forEach(x => x.setAttribute('aria-pressed', String(x === b))); $$('.site', sitesEl).forEach(c => c.hidden = !(st === 'All' || c.dataset.style === st)); };
+    b.onclick = () => { sitesEl.classList.remove('collapsed'); $('#sites-more').hidden = true; $$('.cat', siteFilter).forEach(x => x.setAttribute('aria-pressed', String(x === b))); $$('.site', sitesEl).forEach(c => c.hidden = !(st === 'All' || c.dataset.style === st)); };
     siteFilter.append(b);
   });
 })();
